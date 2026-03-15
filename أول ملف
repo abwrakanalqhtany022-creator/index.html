@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقوات أبو هاشم</title>
+    <style>
+        body { 
+            margin: 0; padding: 0; font-family: 'Arial', sans-serif; 
+            background: #001a00; color: white; text-align: center;
+        }
+        .header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('qat1.jpg');
+            background-size: cover; background-position: center;
+            padding: 50px 20px; border-bottom: 3px solid #4caf50;
+        }
+        h1 { color: #8bc34a; font-size: 38px; margin: 0; text-shadow: 2px 2px 4px #000; }
+        .slogan { color: #ffd700; font-size: 20px; font-weight: bold; margin-top: 10px; }
+        
+        .main-content { padding: 20px; }
+        .description { font-size: 19px; line-height: 1.6; background: rgba(255,255,255,0.1); padding: 15px; border-radius: 15px; }
+
+        .btn { 
+            display: flex; align-items: center; justify-content: center;
+            padding: 18px; margin: 15px auto; width: 85%; max-width: 300px;
+            border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 20px; transition: 0.3s;
+        }
+        .whatsapp { background: #25d366; color: white; }
+        .call { background: white; color: black; }
+
+        .gallery { padding: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .gallery img { width: 100%; border-radius: 10px; border: 1px solid #4caf50; }
+        
+        .footer { padding: 20px; font-size: 14px; opacity: 0.7; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>أبو هاشم لجميع وأجود القات</h1>
+        <div class="slogan">📍 سوق الفكيكة</div>
+    </div>
+
+    <div class="main-content">
+        <div class="description">
+            🔥 <b>قات العيد وكل الأوقات</b> 🔥<br>
+            عمري، جمم، روس، وكل ما يطيب به الخاطر<br>
+            قطفة يومها.. جودة تبيض الوجه!
+        </div>
+
+        <a href="https://wa.me/967734071766" class="btn whatsapp">🟢 اطلب عبر واتساب</a>
+        <a href="tel:734071766" class="btn call">📞 إتصال مباشر</a>
+    </div>
+
+    <h3 style="color: #ffd700;">📸 معرض الصور (قطفة اليوم)</h3>
+    <div class="gallery">
+        <img src="qat1.jpg" alt="قات أبو هاشم">
+        <img src="qat2.jpg" alt="قات أبو هاشم">
+        <img src="qat3.jpg" alt="قات أبو هاشم">
+        <img src="qat4.jpg" alt="قات أبو هاشم">
+    </div>
+
+    <div class="footer">
+        بإدارة أبو هاشم | حياكم الله جميعاً
+    </div>
+
+</body>
+</html>
